@@ -1,4 +1,4 @@
-# Minecraft Portable Launcher
+# AleCraft
 
 > [!IMPORTANT]
 > Este repositorio **NO incluye** la carpeta `minecraft`, que contiene el `.minecraft` completo con los mods, configuraciones y demás archivos necesarios para jugar.
