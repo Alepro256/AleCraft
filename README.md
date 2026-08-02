@@ -21,7 +21,7 @@ Ese paquete incluye:
 
 ## Ale_256's Modpack
 
-Minecraft Portable viene preparado con **Ale_256's Modpack**, un modpack centrado en ofrecer la mejor experiencia posible manteniendo el juego ligero y fluido.
+AleCraft viene preparado con **Ale_256's Modpack**, un modpack centrado en ofrecer la mejor experiencia posible manteniendo el juego ligero y fluido.
 
 Características:
 
